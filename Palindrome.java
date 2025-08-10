@@ -1,5 +1,5 @@
 import java.util.*;
-class array {
+class Palindrome {
     public static void main(String args[]){
         Scanner in = new Scanner(System.in);
         int a = in.nextInt();
@@ -20,4 +20,5 @@ class array {
             return false;
         }
     }
+
 }
